@@ -1,9 +1,7 @@
 
 <img width="937" height="120" alt="image" src="https://github.com/user-attachments/assets/b7af7d0d-9558-45d7-b8f8-8f44f6f6f7f6" />
 
-
 <p align="center">
-
   <a href="https://github.com/marvelous-pt">@marvelous-pt</a>
   <br>
 </p>
