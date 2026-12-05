@@ -39,6 +39,6 @@ $$\color{#ad9cbb}{\text{w2i}}$$
   <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/cc9f128d-a6d4-4663-b620-b65ccd4f3fa0" />
 </a>
 
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/2622d06c-267c-481c-a636-8f64cee6890e" />
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/2622d06c-267c-481c-a636-8f64cee6890e" />
 
 </p>
